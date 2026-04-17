@@ -1,0 +1,88 @@
+// Nombre: Carlos Eduardo Hernández
+// Grupo: 2BPGM
+// Materia: Implementa Software de Sistemas Informáticos
+// Docente: Manuel Leobardo Zavala Arriaza
+// Fecha: 16 de Abril de 2026
+// Practica: Switch Operaciones (Menu de Operaciones Artiméticas Básicas)
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    // Declaración de variables
+    int opcion = 0;
+    
+    // Desplegamos MENU
+    cout<<"MENU DE OPERACIONES \n";
+    cout<<"1. Suma \n";
+    cout<<"2. Resta \n";
+    cout<<"3. Multiplicación \n";
+    cout<<"4. División \n";
+    
+    // Solicitamos captura
+    cout<<"Selecciona una opción: ";
+    cin>>opcion;
+    
+    // Switch
+    switch(opcion) 
+    {
+        case 1:
+        {int numero_1, numero_2, resultado;
+        
+        cout<<"Primer número: ";
+        cin>>numero_1;
+        
+        cout<<"Segundo número: ";
+        cin>>numero_2;
+        
+        resultado = numero_1 + numero_2;
+        cout<<"Resultado: " << resultado;
+        break;}
+        
+        case 2:
+        {int numero_1, numero_2, resultado;
+        
+        cout<<"Primer número: ";
+        cin>>numero_1;
+        
+        cout<<"Segundo número: ";
+        cin>>numero_2;
+        
+        resultado = numero_1 - numero_2;
+        cout<<"Resultado: " << resultado;
+        break;}
+        
+        case 3:
+        {int numero_1, numero_2, resultado;
+        
+        cout<<"Primer número: ";
+        cin>>numero_1;
+        
+        cout<<"Segundo número: ";
+        cin>>numero_2;
+        
+        resultado = numero_1 * numero_2;
+        cout<<"Resultado: " << resultado;
+        break;}
+        
+        case 4:
+        {int numero_1, numero_2, resultado;
+        
+        cout<<"Primer número: ";
+        cin>>numero_1;
+        
+        cout<<"Segundo número: ";
+        cin>>numero_2;
+        
+        resultado = numero_1 / numero_2;
+        cout<<"Resultado: " << resultado;
+        break;}
+        
+        default:
+        cout<<"Error de captura, selecciona una opción valida";
+        break;
+    }
+    
+    return 0;
+}
